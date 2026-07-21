@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# VS Code / IntelliJ
+.idea/
+.vscode/
+
+# Trained model (PyTorch)
+*.pth
+
+# Dataset
+dataset/
+
+# Virtual environment
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
